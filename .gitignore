@@ -1,0 +1,10 @@
+# NetBeans build output and local settings
+build/
+dist/
+nbproject/private/
+
+# Runtime data created by the app
+booking_history.txt
+
+# OS files
+.DS_Store
